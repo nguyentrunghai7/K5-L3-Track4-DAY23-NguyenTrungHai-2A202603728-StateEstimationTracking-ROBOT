@@ -1,0 +1,21 @@
+time,command,solution_sha,outcome
+2026-12-09T21:46:14+07:00,check,e37eb2d74ea2,error: UnicodeEncodeError: 'charmap' codec can't encode characters in position 4-5: character maps to <undefined>
+2026-12-09T21:46:17+07:00,predict A,e37eb2d74ea2,ok
+2026-12-09T21:46:17+07:00,predict A,e37eb2d74ea2,error: UnicodeEncodeError: 'charmap' codec can't encode character '\u0110' in position 0: character maps to <undefined>
+2026-12-09T21:46:20+07:00,A,e37eb2d74ea2,error: UnicodeEncodeError: 'charmap' codec can't encode character '\u1ec7' in position 8: character maps to <undefined>
+2026-12-09T21:46:49+07:00,predict B,e37eb2d74ea2,ok
+2026-12-09T21:46:51+07:00,predict C,e37eb2d74ea2,ok
+2026-12-09T21:49:15+07:00,A,e37eb2d74ea2,ok; lần 1; chọn q 2.4 · r 0.03
+2026-12-09T21:54:03+07:00,predict B,e37eb2d74ea2,ok
+2026-12-09T22:00:17+07:00,B,e37eb2d74ea2,ok; lần 1; chọn + ReID + CMC
+2026-12-09T22:00:25+07:00,predict C,e37eb2d74ea2,ok
+2026-12-09T22:03:12+07:00,C,e37eb2d74ea2,ok; lần 1; chọn n_init 1 · max_age 60
+2026-12-09T22:03:45+07:00,diagnose tuning,e37eb2d74ea2,ok; cấu hình C
+2026-12-09T22:03:58+07:00,predict D,e37eb2d74ea2,ok
+2026-12-09T22:04:28+07:00,view tuning0,e37eb2d74ea2,ok
+2026-12-09T22:05:46+07:00,D,e37eb2d74ea2,ok; tuning; reid-30
+2026-12-09T22:07:35+07:00,D,e37eb2d74ea2,ok; tuning; reid-120
+2026-12-09T22:09:34+07:00,D --final,e37eb2d74ea2,ok; reid-120
+2026-12-09T22:10:12+07:00,diagnose tuning,e37eb2d74ea2,ok; cấu hình D reid-120
+2026-12-09T22:11:36+07:00,view tuning0,e37eb2d74ea2,ok
+2026-12-09T22:12:02+07:00,view tuning3,e37eb2d74ea2,ok

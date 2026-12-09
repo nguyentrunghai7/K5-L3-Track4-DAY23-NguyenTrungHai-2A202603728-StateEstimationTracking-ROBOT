@@ -1,0 +1,26 @@
+Day 23 · verify · nhánh robot · MSSV 2A202603728
+1. Code
+  OK    tệp given (runner, tracker, mô phỏng, test, metric) khớp bản gốc
+  OK    pytest: 27 passed in 2.68s
+  OK    8 TODO gọi được
+2. Kết quả
+  OK    MSSV và seed khớp
+  OK    đủ thí nghiệm A, B, C
+  OK    dự đoán A ghi trước lần chạy đầu (1 lần chạy)
+  OK    dự đoán B ghi trước lần chạy đầu (1 lần chạy)
+  OK    dự đoán C ghi trước lần chạy đầu (1 lần chạy)
+  OK    dự đoán D ghi trước lần chạy đầu (2 lần chạy)
+  OK    tệp D khớp tuning và --final: configs/D-reid-120.json
+  OK    đủ hai tệp diagnose, số sự kiện khớp theo seed
+3. Ngưỡng (WARN, không phải FAIL)
+  OK    HOTA eval của cấu hình chọn ở C = 0.4337 (ngưỡng >= 0.38)
+  OK    IDF1 eval của cấu hình chọn ở C = 0.4612 (ngưỡng >= 0.42)
+4. Báo cáo
+  OK    báo cáo 2A202603728_NguyenTrungHai.md
+5. Chạy lại (tái lập)
+  OK    A tái lập khớp (12 cấu hình)
+  OK    B tái lập khớp (12 cấu hình)
+  OK    C tái lập khớp (9 cấu hình)
+  OK    D tái lập khớp: 2 lượt tuning và eval cấu hình chốt, normal/dense
+
+Kết quả: 0 FAIL · 0 WARN · 18 OK
